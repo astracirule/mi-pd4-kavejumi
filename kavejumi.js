@@ -33,7 +33,7 @@ function formatetEur(centi) {
 }
 
 function kopsavilkums(maksas) {
-  if (!maksas || maksas.length === 0) {
+  if (!maksas || maksas.length === 0 || maksas.every((m) => m === 0)) {
     return "Nav kavējumu";
   }
   const kopa = maksas.reduce((a, b) => a + b, 0);
